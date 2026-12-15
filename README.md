@@ -165,3 +165,4 @@ I'll help you convert the data into the markdown format you've started. I'll con
 - [llms-generator](https://github.com/nfodor/llms-generator)
 - [starlight-llms-txt](https://delucis.github.io/starlight-llms-txt/)
 - [turva-llms-txt-validator](https://github.com/erekola/llms-txt-validator)
+- [AXLint](https://github.com/benmooo/axlint) — open-source CLI that scans a site for llms.txt, markdown negotiation, schema and MCP readiness (25 checks, MIT)
