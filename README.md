@@ -17,6 +17,7 @@ I'll help you convert the data into the markdown format you've started. I'll con
 - [AppZung](https://appzung.com/llms.txt)
 - [Aptible](https://www.aptible.com/docs/llms.txt)
 - [Argil AI](https://docs.argil.ai/llms.txt)
+- [AuroraOval](https://auroraoval.com/llms.txt)
 - [Axiom](https://axiom.co/docs/llms.txt)
 - [Axle](https://docs.axle.insure/llms.txt)
 - [Azumuta](https://www.azumuta.com/llms.txt)
