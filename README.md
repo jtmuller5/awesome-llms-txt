@@ -20,6 +20,7 @@ I'll help you convert the data into the markdown format you've started. I'll con
 - [Axiom](https://axiom.co/docs/llms.txt)
 - [Axle](https://docs.axle.insure/llms.txt)
 - [Azumuta](https://www.azumuta.com/llms.txt)
+- [BaroWatch](https://barowatch.com/llms.txt)
 - [BaseHub](https://docs.basehub.com/llms.txt)
 - [Bika.ai](https://bika.ai/llms.txt)
 - [Bucket](https://docs.bucket.co/llms.txt)
