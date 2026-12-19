@@ -101,6 +101,7 @@ I'll help you convert the data into the markdown format you've started. I'll con
 - [OpenPhone](https://www.openphone.com/docs/llms.txt)
 - [OpenPipe](https://docs.openpipe.ai/llms.txt)
 - [Oxla](https://docs.oxla.com/llms.txt)
+- [ParcelPermit](https://parcelpermit.com/llms.txt)
 - [Perplexity](https://docs.perplexity.ai/llms.txt)
 - [Pics.io](https://blog.pics.io/static/llms.txt)
 - [Pinata](https://docs.pinata.cloud/llms.txt)
