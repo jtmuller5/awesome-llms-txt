@@ -38,6 +38,7 @@ I'll help you convert the data into the markdown format you've started. I'll con
 - [Datafold](https://docs.datafold.com/llms.txt)
 - [DeployHQ](https://www.deployhq.com/llms.txt)
 - [Dopp Finance](https://docs.dopp.finance/llms.txt)
+- [DOT Verdict](https://dotverdict.com/llms.txt)
 - [dotenvx](https://dotenvx.com/llms.txt)
 - [Dub](https://dub.co/docs/llms.txt)
 - [DuckDB](https://duckdb.org/duckdb-docs.md)
