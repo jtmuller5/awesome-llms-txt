@@ -29,6 +29,7 @@ I'll help you convert the data into the markdown format you've started. I'll con
 - [Cloudflare Docs](https://developers.cloudflare.com/llms.txt)
 - [Cobo](https://www.cobo.com/developers/llms.txt)
 - [Codeium](https://docs.codeium.com/llms.txt)
+- [CodeTrendy](https://codetrendy.com/llms.txt)
 - [Cog](https://cog.run/llms.txt)
 - [Conductor](https://docs.conductor.is/llms.txt)
 - [CrewAI](https://docs.crewai.com/llms.txt)
