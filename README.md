@@ -60,6 +60,7 @@ I'll help you convert the data into the markdown format you've started. I'll con
 - [Flatfile](https://flatfile.com/docs/llms.txt)
 - [FlowX](https://docs.flowx.ai/llms.txt)
 - [FractalPay](https://docs.fractalpay.com/llms.txt)
+- [FreshRemoteRoles](https://freshremoteroles.com/llms.txt)
 - [Frigade](https://docs.frigade.com/llms.txt)
 - [Galileo](https://docs.rungalileo.io/llms.txt)
 - [Giselle](https://docs.giselles.ai/llms.txt)
