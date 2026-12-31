@@ -156,6 +156,7 @@ I'll help you convert the data into the markdown format you've started. I'll con
 - [WXT](https://wxt.dev/knowledge/docs.txt)
 - [Zapier](https://docs.zapier.com/llms.txt)
 - [ZenML](https://www.zenml.io/llms.txt)
+- [Zipline](https://zipline.fast/llms.txt)
 
 ## Tools
 
